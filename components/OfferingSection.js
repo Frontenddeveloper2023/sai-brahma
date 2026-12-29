@@ -68,15 +68,19 @@ export default function OfferingSection() {
 
           {/* Right: Content */}
           <div className="lg:col-span-7 text-center lg:text-left">
-        
+            <div className="offering-reveal flex items-center justify-center lg:justify-start gap-3 mb-2.5">
+              <span className="h-[1px] w-10 bg-[#E7B22F]" />
+              <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#DC175C]">
+                Sacred Offering
+              </span>
+              <span className="h-[1px] w-10 bg-[#E7B22F]" />
+            </div>
 
             <h2 className="offering-reveal font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl lg:text-5xl font-normal text-[#8E061D] leading-tight">
               An Offering at the Lotus Feet of Swami
             </h2>
 
-            <p className="offering-reveal mt-3 font-[family-name:var(--font-cormorant)] italic text-2xl sm:text-3xl font-normal text-[#DC175C]">
-              Discover the Power of Inner Peace
-            </p>
+        
 
             <div className="offering-reveal flex items-center justify-center lg:justify-start gap-3 my-6">
               <span className="h-[1.5px] w-16 bg-gradient-to-r from-[#DC175C] to-[#E7B22F]" />
@@ -89,6 +93,13 @@ export default function OfferingSection() {
               Feet of Swami. May His teachings inspire us to look within,
               understand the deeper purpose of life and move towards peace, love
               and spiritual awareness.
+            </p>
+            <p className="offering-reveal mt-4 text-base sm:text-[17px] font-normal leading-relaxed text-gray-700 max-w-2xl mx-auto lg:mx-0">
+              In every step of our journey, His timeless wisdom gently reminds
+              us that true happiness resides within the heart. Through faith,
+              patience, selfless service, and quiet contemplation, may we
+              nurture kindness, overcome inner turmoil, and live each day with
+              humility, clarity, and devotion.
             </p>
 
             <div className="offering-reveal mt-9">

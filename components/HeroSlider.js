@@ -278,7 +278,7 @@ export default function HeroSlider() {
     gsap.set(progressRef.current, { scaleX: 0, transformOrigin: "left center" });
     timerRef.current = gsap.to(progressRef.current, {
       scaleX: 1,
-      duration: 6.5,
+      duration: 3,
       ease: "none",
       onComplete: () => {
         setActiveIndex((prev) => (prev + 1) % SLIDES.length);
@@ -303,7 +303,6 @@ export default function HeroSlider() {
     <section
       id="home"
       ref={containerRef}
-      onMouseEnter={() => setIsPaused(true)}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       className="relative min-h-screen lg:h-screen lg:max-h-[1080px] w-full overflow-hidden flex flex-col justify-between pt-[152px] pb-5 lg:pt-[188px] lg:pb-6 [perspective:1200px]"
@@ -384,30 +383,6 @@ export default function HeroSlider() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
           {/* Left: Slide Text Content */}
           <div className="lg:col-span-7 text-center lg:text-left">
-            <div className="hero-eyebrow inline-flex items-center justify-center lg:justify-start gap-2.5 mb-4">
-              <Image
-                src="/sai-brahma-2/lotus.png"
-                alt=""
-                width={22}
-                height={22}
-                className="w-5 h-5 object-contain"
-              />
-              <span className="text-[11px] sm:text-xs font-medium tracking-[0.12em] uppercase text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">
-                {slide.label}
-              </span>
-              <span className="text-[#FDE89A] drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">•</span>
-              <span className="text-xs font-medium text-[#FDE89A] drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">
-                {slide.sanskrit}
-              </span>
-              <Image
-                src="/sai-brahma-2/lotus.png"
-                alt=""
-                width={22}
-                height={22}
-                className="w-5 h-5 object-contain"
-              />
-            </div>
-
             <h1 className="hero-heading font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl lg:text-[2.95rem] xl:text-[3.6rem] font-bold leading-[1.1] tracking-tight text-[#FFF8EE] drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)] line-clamp-2">
               {slide.heading}
             </h1>
@@ -418,6 +393,7 @@ export default function HeroSlider() {
               <span className="h-[1px] w-10 bg-gradient-to-r from-[#E7B22F]/60 to-transparent rounded-full" />
             </div>
 
+<<<<<<< HEAD
             <p className="hero-desc max-w-2xl mx-auto lg:mx-0 font-[family-name:var(--font-cormorant)] text-lg sm:text-xl lg:text-[1.35rem] leading-relaxed text-[#FFF8EE]/90 font-normal">
               {slide.description}
             </p>
@@ -430,6 +406,22 @@ export default function HeroSlider() {
               <Button variant="outlineLight" href="#about">
                 Discover Sai Brahma
               </Button>
+=======
+            <div className="hero-cta-wrap mt-6 flex items-center justify-center lg:justify-start">
+              <Link
+                href={slide.buttonHref}
+                className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#1a0308] bg-[#E7B22F] shadow-[0_10px_35px_rgba(231,178,47,0.42)] hover:bg-[#CF6A0B] hover:text-[#FFF8EE] hover:scale-[1.03] transition-all duration-300 whitespace-nowrap"
+              >
+                <span>{slide.buttonText}</span>
+                <Image
+                  src="/sai-brahma-2/diya.png"
+                  alt=""
+                  width={26}
+                  height={26}
+                  className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
+                />
+              </Link>
+>>>>>>> 47a7d4a7546c7297b5aabf3cfc7b1255f5995b5f
             </div>
           </div>
 
@@ -540,20 +532,15 @@ export default function HeroSlider() {
               </div>
 
               {/* Focal Sacred Disc */}
-              <div className="hero-emblem-core relative w-[58%] h-[58%] rounded-full overflow-hidden flex items-center justify-center bg-[#5a0a18] border-[3px] border-[#E7B22F] shadow-[0_0_60px_rgba(231,178,47,0.5),inset_0_0_30px_rgba(231,178,47,0.3)]">
+              <div className="hero-emblem-core relative w-[72%] h-[72%] rounded-full overflow-hidden flex items-center justify-center bg-[#5a0a18] border-[3px] border-[#E7B22F] shadow-[0_0_60px_rgba(231,178,47,0.5),inset_0_0_30px_rgba(231,178,47,0.3)]">
                 <Image
                   src={slide.image}
                   alt={slide.centerCaption}
                   fill
-                  sizes="(max-width: 640px) 220px, 280px"
-                  className="object-contain object-center"
+                  sizes="(max-width: 640px) 260px, 340px"
+                  className="object-cover object-top"
                 />
                 <div className="absolute inset-0 rounded-full ring-2 ring-inset ring-[#FDE89A]/50 pointer-events-none" />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1a0308]/90 via-[#8E061D]/65 to-transparent pt-6 pb-3 flex justify-center pointer-events-none">
-                  <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-[#FDE89A] font-semibold drop-shadow">
-                    {slide.centerCaption}
-                  </span>
-                </div>
               </div>
             </div>
           </div>

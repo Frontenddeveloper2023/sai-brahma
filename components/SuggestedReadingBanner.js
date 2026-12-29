@@ -58,7 +58,7 @@ export default function SuggestedReadingBanner() {
   const sectionRef = useRef(null);
   const [page, setPage] = useState(0);
   const [paused, setPaused] = useState(false);
-  const perPage = 3;
+  const perPage = 5;
   const totalPages = Math.ceil(SUGGESTED_BOOKS.length / perPage);
   const visibleBooks = SUGGESTED_BOOKS.slice(
     page * perPage,
@@ -129,98 +129,79 @@ export default function SuggestedReadingBanner() {
       <div className="pointer-events-none absolute bottom-5 right-5 w-10 h-10 border-b-2 border-r-2 border-[#E7B22F]/70 hidden sm:block" />
 
       <div className="relative z-10 max-w-6xl mx-auto px-6 sm:px-10">
-        {/* Top Banner Header */}
-        <div className="flex flex-col lg:flex-row items-center justify-between gap-6 lg:gap-10 mb-8">
-          <div className="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-6 max-w-3xl">
-            <div className="reading-banner-reveal w-16 h-16 shrink-0 flex items-center justify-center">
-              <Image
-                src="/sai-brahma-2/w4.png"
-                alt="Suggested Reading"
-                width={64}
-                height={64}
-                className="w-16 h-16 object-contain drop-shadow-[0_6px_18px_rgba(231,178,47,0.45)]"
-              />
-            </div>
-
-            <div>
-              <h2 className="reading-banner-reveal font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight text-[#6e0418]">
-                Suggested Reading
-              </h2>
-              <p className="reading-banner-reveal mt-2 font-[family-name:var(--font-cormorant)] italic text-xl sm:text-2xl font-normal text-[#DC175C]">
-                Books That Inspire Thought and Understanding
-              </p>
-              <p className="reading-banner-reveal mt-3 text-base sm:text-[17px] font-normal leading-relaxed text-gray-700">
-                Reading can open new perspectives and deepen our understanding
-                of spiritual teachings and life&apos;s essential questions.
-                Explore a curated collection of suggested books that offer
-                valuable insights into spirituality, self-discovery, wisdom and
-                personal growth.
-              </p>
-            </div>
+        {/* Top Banner Header (Centered to match other sections) */}
+        <div className="text-center max-w-3xl mx-auto mb-10">
+          <div className="reading-banner-reveal flex items-center justify-center gap-3 mb-2.5">
+            <span className="h-[1px] w-10 bg-[#E7B22F]" />
+            <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#DC175C]">
+              Curated Library
+            </span>
+            <span className="h-[1px] w-10 bg-[#E7B22F]" />
           </div>
+          <h2 className="reading-banner-reveal font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight text-[#6e0418]">
+            Suggested Reading
+          </h2>
+    
+          <p className="reading-banner-reveal mt-3 text-base sm:text-[17px] font-normal leading-relaxed text-gray-700">
+            Reading can open new perspectives and deepen our understanding
+            of spiritual teachings and life&apos;s essential questions.
+            Explore a curated collection of suggested books that offer
+            valuable insights into spirituality, self-discovery, wisdom and
+            personal growth.
+          </p>
 
+<<<<<<< HEAD
           <div className="reading-banner-reveal shrink-0">
             <Button href="#contact">View Suggested Books</Button>
+=======
+          <div className="reading-banner-reveal mt-6">
+            <Link
+              href="#contact"
+              className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#FFF8EE] bg-[#8E061D] shadow-[0_8px_24px_rgba(142,6,29,0.28)] hover:bg-[#AA032F] hover:scale-[1.03] transition-all duration-300 whitespace-nowrap"
+            >
+              <span>View Suggested Books</span>
+              <Image
+                src="/sai-brahma-2/diya.png"
+                alt=""
+                width={26}
+                height={26}
+                className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
+              />
+            </Link>
+>>>>>>> 47a7d4a7546c7297b5aabf3cfc7b1255f5995b5f
           </div>
         </div>
 
-        {/* 6 Book Cover Slider (3 aligned medium books per view + auto-swipe) */}
+        {/* Continuous Smooth Infinite Book Slider (zero empty space) */}
         <div
-          className="relative max-w-[860px] mx-auto"
+          className="relative max-w-6xl mx-auto overflow-hidden py-3"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
-          <button
-            type="button"
-            aria-label="Previous books"
-            onClick={() => setPage((p) => (p - 1 + totalPages) % totalPages)}
-            className="absolute -left-2 sm:-left-12 top-[148px] -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white border border-[#E7B22F] text-[#8E061D] shadow-md flex items-center justify-center hover:bg-[#8E061D] hover:text-[#FFF8EE] transition-colors cursor-pointer"
+          <div
+            className="flex w-max items-start gap-6 sm:gap-8"
+            style={{
+              animation: "marqueeLoop 32s linear infinite",
+              animationPlayState: paused ? "paused" : "running",
+            }}
           >
-            <ChevronLeft className="w-5 h-5" />
-          </button>
-
-          <div className="books-grid grid grid-cols-1 sm:grid-cols-3 gap-5 items-start">
-            {visibleBooks.map((book) => (
+            {[...SUGGESTED_BOOKS, ...SUGGESTED_BOOKS].map((book, idx) => (
               <div
-                key={book.id}
-                className="book-card group flex flex-col items-center"
+                key={`${book.id}-${idx}`}
+                aria-hidden={idx >= SUGGESTED_BOOKS.length ? "true" : undefined}
+                className="book-card group flex flex-col items-center shrink-0 w-[180px] sm:w-[200px]"
               >
-                <div className="relative h-[300px] flex items-center justify-center group-hover:-translate-y-1.5 transition-all duration-300">
+                <div className="relative h-[260px] sm:h-[280px] w-full flex items-center justify-center group-hover:-translate-y-1.5 transition-all duration-300">
                   <img
                     src={book.image}
                     alt={book.title}
                     className="block h-full w-auto max-w-full rounded-lg shadow-[0_14px_26px_rgba(90,10,24,0.24)] group-hover:shadow-[0_20px_34px_rgba(90,10,24,0.34)] transition-shadow duration-300"
                   />
                 </div>
-                <h3 className="mt-3 text-center font-[family-name:var(--font-cinzel)] text-base font-medium text-[#6e0418] leading-snug max-w-[240px]">
+                <p className="mt-3 text-center font-[family-name:var(--font-cinzel)] text-base font-medium text-[#6e0418] leading-snug max-w-[190px]">
                   {book.title}
-                </h3>
+                </p>
               </div>
-            ))}
-          </div>
-
-          <button
-            type="button"
-            aria-label="Next books"
-            onClick={() => setPage((p) => (p + 1) % totalPages)}
-            className="absolute -right-2 sm:-right-12 top-[148px] -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white border border-[#E7B22F] text-[#8E061D] shadow-md flex items-center justify-center hover:bg-[#8E061D] hover:text-[#FFF8EE] transition-colors cursor-pointer"
-          >
-            <ChevronRight className="w-5 h-5" />
-          </button>
-
-          {/* Dot Indicators */}
-          <div className="mt-6 flex items-center justify-center gap-2">
-            {Array.from({ length: totalPages }).map((_, idx) => (
-              <button
-                key={idx}
-                type="button"
-                aria-label={`Books slide ${idx + 1}`}
-                onClick={() => setPage(idx)}
-                className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${page === idx
-                    ? "w-7 bg-[#8E061D]"
-                    : "w-2 bg-[#8E061D]/25 hover:bg-[#8E061D]/60"
-                  }`}
-              />
             ))}
           </div>
         </div>

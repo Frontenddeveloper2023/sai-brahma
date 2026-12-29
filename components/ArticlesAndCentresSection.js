@@ -110,24 +110,12 @@ export default function ArticlesAndCentresSection() {
       <div className="relative z-10 max-w-6xl mx-auto px-6 sm:px-10">
         {/* Heading */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="flex items-center justify-center gap-3 mb-3">
-            <Image
-              src="/sai-brahma-2/mala.png"
-              alt=""
-              width={26}
-              height={26}
-              className="w-6 h-6 object-contain"
-            />
+          <div className="flex items-center justify-center gap-3 mb-2.5">
+            <span className="h-[1px] w-10 bg-[#E7B22F]" />
             <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FDE89A] drop-shadow-[0_2px_6px_rgba(0,0,0,0.65)]">
               Sacred Temple Showcase
             </span>
-            <Image
-              src="/sai-brahma-2/mala.png"
-              alt=""
-              width={26}
-              height={26}
-              className="w-6 h-6 object-contain"
-            />
+            <span className="h-[1px] w-10 bg-[#E7B22F]" />
           </div>
           <h2 className="font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight text-white drop-shadow-[0_3px_12px_rgba(0,0,0,0.65)]">
             Spiritual Energy Centres
