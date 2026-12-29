@@ -5,7 +5,7 @@ const VARIANT_CLASSES = {
   primary:
     "bg-[#8E061D] text-[#FFF8EE] shadow-[0_6px_18px_rgba(142,6,29,0.22)] hover:bg-[#AA032F] focus-visible:ring-[#8E061D]",
   gold:
-    "bg-[#E7B22F] text-[#1a0308] shadow-[0_6px_18px_rgba(231,178,47,0.3)] hover:bg-[#CF6A0B] hover:text-[#FFF8EE] focus-visible:ring-[#E7B22F]",
+    "bg-[#CF6A0B] text-[#FFF8EE] shadow-[0_6px_18px_rgba(207,106,11,0.3)] hover:bg-[#8E061D] hover:text-[#FFF8EE] focus-visible:ring-[#CF6A0B]",
   outline:
     "border border-[#8E061D] text-[#8E061D] bg-transparent hover:bg-[#8E061D] hover:text-[#FFF8EE] focus-visible:ring-[#8E061D]",
   outlineLight:
