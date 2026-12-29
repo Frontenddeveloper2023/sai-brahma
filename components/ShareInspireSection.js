@@ -60,6 +60,13 @@ export default function ShareInspireSection() {
           {/* Left Side: Heading + Subheading directly above Swami's Image */}
           <div className="lg:col-span-5 flex flex-col justify-end">
             <div className="px-6 sm:px-10 lg:pl-14 lg:pr-6 mb-3 text-center lg:text-left">
+              <div className="share-reveal flex items-center justify-center lg:justify-start gap-3 mb-2.5">
+                <span className="h-[1px] w-10 bg-[#E7B22F]" />
+                <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#DC175C]">
+                  Community Voices
+                </span>
+                <span className="h-[1px] w-10 bg-[#E7B22F]" />
+              </div>
               <h2 className="share-reveal font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight text-[#6e0418]">
                 Share & Inspire
               </h2>

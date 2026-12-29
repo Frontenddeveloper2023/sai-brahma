@@ -36,7 +36,7 @@ export default function LotusScrollIndicator() {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none fixed right-2 sm:right-3 top-28 bottom-8 z-[60] hidden sm:flex flex-col items-center w-8"
+      className="pointer-events-none fixed right-2 sm:right-3 top-44 bottom-8 z-[60] hidden sm:flex flex-col items-center w-8"
     >
       {/* Delicate vertical golden track */}
       <div className="relative flex-1 w-[2px] rounded-full bg-gradient-to-b from-[#E7B22F]/25 via-[#DC175C]/30 to-[#E7B22F]/25">

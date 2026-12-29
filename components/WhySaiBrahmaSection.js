@@ -78,15 +78,18 @@ export default function WhySaiBrahmaSection() {
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.75)_0%,rgba(231,178,47,0.12)_55%,rgba(170,3,47,0.06)_100%)]" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8">
-        {/* Heading flanked by Lotus PNGs */}
+        {/* Heading */}
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
-          <div className="flex items-center justify-center gap-4 sm:gap-5">
-            <span className="h-[1.5px] w-10 sm:w-14 bg-[#CF6A0B]/60" />
-            <h2 className="font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight text-[#6e0418] text-center">
-              Why Sai Brahma?
-            </h2>
-            <span className="h-[1.5px] w-10 sm:w-14 bg-[#CF6A0B]/60" />
+          <div className="flex items-center justify-center gap-3 mb-2.5">
+            <span className="h-[1px] w-10 bg-[#E7B22F]" />
+            <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#DC175C]">
+              Our Purpose
+            </span>
+            <span className="h-[1px] w-10 bg-[#E7B22F]" />
           </div>
+          <h2 className="font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight text-[#6e0418] text-center">
+            Why Sai Brahma?
+          </h2>
           <p className="mt-4 text-base sm:text-[17px] font-normal leading-relaxed text-[#4f2029]">
             A space to learn, reflect and explore the deeper dimensions of life
             through spiritual wisdom and meaningful experiences.

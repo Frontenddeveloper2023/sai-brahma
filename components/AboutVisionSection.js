@@ -45,10 +45,16 @@ export default function AboutVisionSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
           {/* Left Side: Content */}
           <div className="lg:col-span-6 text-center lg:text-left">
-
+            <div className="about-fade flex items-center justify-center lg:justify-start gap-3 mb-2.5">
+              <span className="h-[1px] w-10 bg-[#E7B22F]" />
+              <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#DC175C]">
+                Our Vision
+              </span>
+              <span className="h-[1px] w-10 bg-[#E7B22F]" />
+            </div>
 
             <h2 className="about-fade font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl lg:text-5xl font-normal text-[#6e0418] leading-tight">
-              Welcome to Sai Brahma
+              Welcome to <br/> Sai Brahma
             </h2>
 
             <div className="about-fade flex items-center justify-center lg:justify-start gap-3 my-5">

@@ -14,8 +14,8 @@ const TEACH_IMAGES = [
   "/sai-brahma-2/teach1.png",
   "/sai-brahma-2/teach2.png",
   "/sai-brahma-2/teach3.png",
-  "/sai-brahma-2/teach4.png",
-  "/sai-brahma-2/teach5.png",
+  "/sai-brahma-2/Breathing-Exercises.webp",
+  "/sai-brahma-2/Spiritual-Symbols.jpg",
   "/sai-brahma-2/teach6.jpg",
 ];
 
@@ -68,14 +68,9 @@ export default function ExploreTeachingsSection() {
           </h2>
 
           <p className="mt-3 text-base sm:text-[17px] font-normal text-[#3a1019] leading-relaxed">
-            Spiritual understanding grows through learning, personal
-            experiences, reflection and the wisdom shared by those who have
-            explored the deeper meaning of life. Spiritual Insights brings
-            together thoughts, perspectives and practical reflections on
-            Sanatana Dharma, self-discovery, meditation and other aspects of
-            spiritual life. Explore these subjects at your own pace and discover
-            ideas that may inspire greater awareness, understanding and inner
-            growth.
+            Explore thoughts, perspectives, and practical reflections on
+            Sanatana Dharma, self-discovery, and meditation to inspire greater
+            awareness, understanding, and inner growth.
           </p>
         </div>
 
@@ -88,7 +83,7 @@ export default function ExploreTeachingsSection() {
               className="teaching-card group bg-white shadow-[0_6px_24px_rgba(142,6,29,0.08)] hover:-translate-y-1.5 hover:shadow-[0_14px_34px_rgba(142,6,29,0.14)] transition-all duration-300 flex flex-col overflow-hidden h-full"
             >
               {/* Uniform Medium Image Frame (fills full width, equal size) */}
-              <div className="relative w-full aspect-square overflow-hidden bg-[#f5efe6]">
+              <div className="relative w-full aspect-square overflow-hidden bg-[#f5efe6] border border-[#E7B22F]/50">
                 <Image
                   src={TEACH_IMAGES[idx]}
                   alt={cat.title}
@@ -113,7 +108,7 @@ export default function ExploreTeachingsSection() {
                 <div className="mt-auto">
                   <Link
                     href={`#${cat.id}`}
-                    className="inline-block text-xs font-semibold text-[#1a0308] border-b border-[#1a0308] pb-0.5 hover:text-[#AA032F] hover:border-[#AA032F] transition-colors"
+                    className="inline-block text-xs font-semibold text-[#CF6A0B] hover:text-[#AA032F] transition-colors"
                   >
                     Read More
                   </Link>
