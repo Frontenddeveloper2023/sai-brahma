@@ -393,7 +393,6 @@ export default function HeroSlider() {
               <span className="h-[1px] w-10 bg-gradient-to-r from-[#E7B22F]/60 to-transparent rounded-full" />
             </div>
 
-<<<<<<< HEAD
             <p className="hero-desc max-w-2xl mx-auto lg:mx-0 font-[family-name:var(--font-cormorant)] text-lg sm:text-xl lg:text-[1.35rem] leading-relaxed text-[#FFF8EE]/90 font-normal">
               {slide.description}
             </p>
@@ -406,22 +405,6 @@ export default function HeroSlider() {
               <Button variant="outlineLight" href="#about">
                 Discover Sai Brahma
               </Button>
-=======
-            <div className="hero-cta-wrap mt-6 flex items-center justify-center lg:justify-start">
-              <Link
-                href={slide.buttonHref}
-                className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#1a0308] bg-[#E7B22F] shadow-[0_10px_35px_rgba(231,178,47,0.42)] hover:bg-[#CF6A0B] hover:text-[#FFF8EE] hover:scale-[1.03] transition-all duration-300 whitespace-nowrap"
-              >
-                <span>{slide.buttonText}</span>
-                <Image
-                  src="/sai-brahma-2/diya.png"
-                  alt=""
-                  width={26}
-                  height={26}
-                  className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
-                />
-              </Link>
->>>>>>> 47a7d4a7546c7297b5aabf3cfc7b1255f5995b5f
             </div>
           </div>
 

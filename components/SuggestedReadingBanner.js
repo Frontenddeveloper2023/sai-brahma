@@ -150,25 +150,8 @@ export default function SuggestedReadingBanner() {
             personal growth.
           </p>
 
-<<<<<<< HEAD
-          <div className="reading-banner-reveal shrink-0">
+          <div className="reading-banner-reveal mt-6 shrink-0">
             <Button href="#contact">View Suggested Books</Button>
-=======
-          <div className="reading-banner-reveal mt-6">
-            <Link
-              href="#contact"
-              className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#FFF8EE] bg-[#8E061D] shadow-[0_8px_24px_rgba(142,6,29,0.28)] hover:bg-[#AA032F] hover:scale-[1.03] transition-all duration-300 whitespace-nowrap"
-            >
-              <span>View Suggested Books</span>
-              <Image
-                src="/sai-brahma-2/diya.png"
-                alt=""
-                width={26}
-                height={26}
-                className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
-              />
-            </Link>
->>>>>>> 47a7d4a7546c7297b5aabf3cfc7b1255f5995b5f
           </div>
         </div>
 
