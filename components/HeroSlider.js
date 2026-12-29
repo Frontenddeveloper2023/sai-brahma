@@ -1,10 +1,10 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import Image from "next/image";
 import gsap from "gsap";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import Button from "@/components/ui/button";
 
 const SLIDES = [
   {
@@ -423,33 +423,13 @@ export default function HeroSlider() {
             </p>
 
             <div className="hero-cta-wrap mt-6 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
-              <Link
-                href={slide.buttonHref}
-                className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#1a0308] bg-[#E7B22F] shadow-[0_10px_35px_rgba(231,178,47,0.42)] hover:bg-[#CF6A0B] hover:text-[#FFF8EE] hover:scale-[1.03] transition-all duration-300 whitespace-nowrap"
-              >
-                <span>{slide.buttonText}</span>
-                <Image
-                  src="/sai-brahma-2/diya.png"
-                  alt=""
-                  width={26}
-                  height={26}
-                  className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
-                />
-              </Link>
+              <Button variant="gold" href={slide.buttonHref}>
+                {slide.buttonText}
+              </Button>
 
-              <Link
-                href="#about"
-                className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#FFF8EE] border border-[#E7B22F]/45 bg-[#8E061D]/40 hover:bg-[#AA032F]/70 hover:border-[#E7B22F] transition-all duration-300 whitespace-nowrap"
-              >
-                <span>Discover Sai Brahma</span>
-                <Image
-                  src="/sai-brahma-2/diya.png"
-                  alt=""
-                  width={26}
-                  height={26}
-                  className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
-                />
-              </Link>
+              <Button variant="outlineLight" href="#about">
+                Discover Sai Brahma
+              </Button>
             </div>
           </div>
 

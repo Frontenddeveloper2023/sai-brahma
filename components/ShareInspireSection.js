@@ -1,10 +1,10 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
-import Link from "next/link";
 import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Button from "@/components/ui/button";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -63,9 +63,6 @@ export default function ShareInspireSection() {
               <h2 className="share-reveal font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl lg:text-5xl font-normal leading-tight text-[#6e0418]">
                 Share & Inspire
               </h2>
-              <p className="share-reveal mt-1.5 font-[family-name:var(--font-cormorant)] italic text-xl sm:text-2xl font-normal text-[#DC175C]">
-                Share Your Experiences. Help Others Discover.
-              </p>
             </div>
             <img
               src="/sai-brahma-2/sai.png"
@@ -91,19 +88,7 @@ export default function ShareInspireSection() {
             </p>
 
             <div className="share-reveal mt-7">
-              <Link
-                href="#contact"
-                className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#FFF8EE] bg-[#8E061D] shadow-[0_8px_24px_rgba(142,6,29,0.28)] hover:bg-[#AA032F] hover:scale-[1.03] transition-all duration-300 whitespace-nowrap"
-              >
-                <span>Share Your Contribution</span>
-                <Image
-                  src="/sai-brahma-2/diya.png"
-                  alt=""
-                  width={26}
-                  height={26}
-                  className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
-                />
-              </Link>
+              <Button href="#contact">Share Your Contribution</Button>
             </div>
           </div>
         </div>

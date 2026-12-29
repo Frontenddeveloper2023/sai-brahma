@@ -1,10 +1,9 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
-import Link from "next/link";
-import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Button from "@/components/ui/button";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -69,19 +68,7 @@ export default function AboutVisionSection() {
             </p>
 
             <div className="about-fade mt-7">
-              <Link
-                href="#why-sai-brahma-2"
-                className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#FFF8EE] bg-[#8E061D] shadow-[0_8px_24px_rgba(142,6,29,0.25)] hover:bg-[#AA032F] hover:scale-[1.03] transition-all duration-300 whitespace-nowrap"
-              >
-                <span>Read More</span>
-                <Image
-                  src="/sai-brahma-2/diya.png"
-                  alt=""
-                  width={26}
-                  height={26}
-                  className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
-                />
-              </Link>
+              <Button href="#why-sai-brahma-2">Read More</Button>
             </div>
           </div>
 

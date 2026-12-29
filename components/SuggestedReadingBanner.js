@@ -1,11 +1,11 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import Button from "@/components/ui/button";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -160,19 +160,7 @@ export default function SuggestedReadingBanner() {
           </div>
 
           <div className="reading-banner-reveal shrink-0">
-            <Link
-              href="#contact"
-              className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#FFF8EE] bg-[#8E061D] shadow-[0_8px_24px_rgba(142,6,29,0.28)] hover:bg-[#AA032F] hover:scale-[1.03] transition-all duration-300 whitespace-nowrap"
-            >
-              <span>View Suggested Books</span>
-              <Image
-                src="/sai-brahma-2/diya.png"
-                alt=""
-                width={26}
-                height={26}
-                className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
-              />
-            </Link>
+            <Button href="#contact">View Suggested Books</Button>
           </div>
         </div>
 

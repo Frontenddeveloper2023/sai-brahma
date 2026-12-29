@@ -1,10 +1,10 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
-import Link from "next/link";
 import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Button from "@/components/ui/button";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -92,19 +92,9 @@ export default function OfferingSection() {
             </p>
 
             <div className="offering-reveal mt-9">
-              <Link
-                href="#meditation"
-                className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#1a0308] bg-[#E7B22F] shadow-[0_8px_22px_rgba(231,178,47,0.35)] hover:bg-[#CF6A0B] hover:text-[#FFF8EE] hover:scale-[1.03] transition-all duration-300 whitespace-nowrap"
-              >
-                <span>Discover Inner Peace</span>
-                <Image
-                  src="/sai-brahma-2/diya.png"
-                  alt=""
-                  width={26}
-                  height={26}
-                  className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
-                />
-              </Link>
+              <Button variant="gold" href="#meditation">
+                Discover Inner Peace
+              </Button>
             </div>
           </div>
         </div>

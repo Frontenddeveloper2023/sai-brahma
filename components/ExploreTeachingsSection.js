@@ -5,8 +5,8 @@ import Link from "next/link";
 import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { ArrowRight } from "lucide-react";
 import { TEACHING_CATEGORIES } from "@/data/homeData";
+import Button from "@/components/ui/button";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -126,19 +126,9 @@ export default function ExploreTeachingsSection() {
 
         {/* Section Button */}
         <div className="mt-10 text-center">
-          <Link
-            href="#articles"
-            className="group inline-flex items-center justify-center gap-1.5 h-12 min-w-[235px] px-6 rounded-full text-xs font-semibold uppercase tracking-[0.14em] text-[#1a0308] bg-[#E7B22F] shadow-[0_8px_24px_rgba(231,178,47,0.35)] hover:bg-[#CF6A0B] hover:text-[#FFF8EE] hover:scale-[1.03] transition-all duration-300 whitespace-nowrap"
-          >
-            <span>Explore Spiritual Insights</span>
-            <Image
-              src="/sai-brahma-2/diya.png"
-              alt=""
-              width={26}
-              height={26}
-              className="w-6 h-6 -my-1 -mr-1 object-contain transition-transform duration-300 group-hover:scale-110"
-            />
-          </Link>
+          <Button variant="gold" href="#articles">
+            Explore Spiritual Insights
+          </Button>
         </div>
       </div>
     </section>
