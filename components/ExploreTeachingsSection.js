@@ -13,7 +13,7 @@ gsap.registerPlugin(ScrollTrigger);
 const TEACH_IMAGES = [
   "/sai-brahma-2/teach1.png",
   "/sai-brahma-2/spiritual-discovery.jpeg",
-  "/sai-brahma-2/Meditation.jpeg",
+  "/sai-brahma-2/meditation.jpeg",
   "/sai-brahma-2/Breathing-Exercises.webp",
   "/sai-brahma-2/Spiritual-Symbols.jpg",
   "/sai-brahma-2/teach6.jpg",
@@ -110,7 +110,7 @@ export default function ExploreTeachingsSection() {
                     href={`#${cat.id}`}
                     className="inline-block text-sm font-semibold text-[#CF6A0B] hover:text-[#AA032F] transition-colors"
                   >
-                    Read More
+                    Explore Now
                   </Link>
                   <div className="mt-2 h-[4px] w-full bg-[#CF6A0B]" />
                 </div>

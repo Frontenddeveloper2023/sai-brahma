@@ -379,7 +379,7 @@ export default function HeroSlider() {
       </div>
 
       {/* Main Content Grid */}
-      <div className="relative z-10 max-w-7xl mx-auto w-full px-6 sm:px-8 lg:px-10 my-auto">
+      <div className="relative z-10 max-w-7xl mx-auto w-full px-14 sm:px-16 lg:px-20 my-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
           {/* Left: Slide Text Content */}
           <div className="lg:col-span-7 text-center lg:text-left">

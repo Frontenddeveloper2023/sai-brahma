@@ -74,7 +74,7 @@ export default function AboutVisionSection() {
             </p>
 
             <div className="about-fade mt-7">
-              <Button href="#why-sai-brahma-2">Read More</Button>
+              <Button href="#why-sai-brahma-2">Explore Now</Button>
             </div>
           </div>
 
