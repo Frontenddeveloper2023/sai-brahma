@@ -107,22 +107,21 @@ export default function Header() {
 
       {/* Tier 2: Pure White Brand Banner */}
       <div className="relative z-20 bg-white border-b border-[#E7B22F]/40 overflow-visible">
-        {/* Peacock pinned to the far left edge, draping onto the bottom bar */}
-        <Image
-          src="/sai-brahma-2/header-becock.png"
-          alt="Peacock"
-          width={150}
-          height={150}
-          priority
-          className="hidden sm:block absolute left-0 top-6 sm:top-7 z-30 h-28 sm:h-[140px] lg:h-[156px] w-auto object-contain pointer-events-none drop-shadow-[0_6px_14px_rgba(0,0,0,0.22)]"
-        />
-        <div className="relative z-10 max-w-7xl mx-auto pl-4 sm:pl-20 md:pl-24 lg:pl-28 xl:pl-8 pr-4 sm:pr-6 lg:pr-8 py-2.5 sm:py-3 flex items-center justify-between gap-3 sm:gap-4">
-          {/* Left: Logo + Brand Name & Tagline */}
+        <div className="relative z-10 max-w-7xl mx-auto pl-4 sm:pl-[86px] xl:pl-[68px] pr-4 sm:pr-6 lg:pr-8 py-2.5 sm:py-3 flex items-center justify-between gap-3 sm:gap-4">
+          {/* Left: Peacock (fixed gap) + Logo + Brand Name & Tagline */}
           <Link
             href="#home"
-            className="flex items-center gap-2.5 sm:gap-3.5 shrink-0 min-w-0"
+            className="relative flex items-center gap-2.5 sm:gap-3.5 shrink-0 min-w-0"
             aria-label="Sai Brahma Home"
           >
+            <Image
+              src="/sai-brahma-2/header-becock.png"
+              alt="Peacock"
+              width={150}
+              height={150}
+              priority
+              className="hidden sm:block absolute -left-[96px] top-3 z-30 h-[144px] w-auto object-contain pointer-events-none drop-shadow-[0_6px_14px_rgba(0,0,0,0.22)]"
+            />
             <Image
               src="/sai-brahma-2/only-logo.png"
               alt="Sai Brahma Logo"
